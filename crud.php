@@ -13,7 +13,7 @@ function crud($action,$table,$data = [] , $where = ""){
 // select 
 // update 
 // delete 
-// this is for testing
+// this is for testing the function
 }
 
 
